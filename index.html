@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="heading">
+        <h1>Math Number Guessing Game</h1>
+         <p>Welcome to the Math Number Guessing Game! In this game, you will be given a mathematical expression, and your task is to guess the correct answer. The expressions will involve basic arithmetic operations such as addition, subtraction, multiplication, and division. You can choose the difficulty level, which will determine the complexity of the expressions. Are you ready to test your math skills? Let's get started!</p>
+    </div>
+
+   <div class="game">
+        <div class="difficulty">
+            <h2>Choose Difficulty Level</h2>
+            <button id="easy">Easy</button>
+            <button id="medium">Medium</button>
+            <button id="hard">Hard</button>
+        </div>
+
+        <div class="question" id="question">
+            <h2>Question:</h2>
+            <p id="expression"></p>
+        </div>
+
+        <div class="answer">
+            <h2>Your Answer:</h2>
+            <input type="text" id="userAnswer" placeholder="Enter your answer here">
+            <button id="submitAnswer">Submit</button>
+        </div>
+
+        <div class="result">
+            <h2>Result:</h2>
+            <p id="resultMessage"></p>
+   </div>
+        
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
